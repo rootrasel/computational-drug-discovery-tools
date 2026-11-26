@@ -8,6 +8,8 @@ from rdkit import Chem, DataStructs
 from rdkit.Chem import rdFingerprintGenerator
 import pandas as pd
 
+import utils.transport
+import utils.session
 app = FastAPI()
 
 # Add CORS Middleware to allow frontend to fetch data
